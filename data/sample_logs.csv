@@ -1,0 +1,29 @@
+log,label
+"Multiple login failures encountered on user 9852 account",Security Alert
+"Abnormal system behavior on server 40, potential security breach",Security Alert
+"Unauthorized access attempt detected from IP 192.168.1.45",Security Alert
+"Brute force attack detected on admin panel",Security Alert
+"Invalid API key used by client app v2.3",Security Alert
+"Access denied for user role: viewer on /admin endpoint",Security Alert
+"[balance inflat] total memory: 8477 MB used: 512.90 MB phys_mem=84172MB",Resource Usage
+"CPU usage spiked to 98.7% on worker node 3",Resource Usage
+"Disk usage at 450 GB on /var/log partition",Resource Usage
+"Heap size exceeded: 2048 MB allocated, 2100 MB requested",Resource Usage
+"High memory consumption detected on microservice auth-service",Resource Usage
+"Out of memory: Kill process or sacrifice child",Resource Usage
+"Escalation rule execution failed for ticket ID 8867 - undefined escalation level",Workflow Error
+"Task assignment for TeamID 3420 could not complete due to invalid priority level",Workflow Error
+"Workflow blocked: approval queue is full",Workflow Error
+"Job scheduler failed to assign task to worker pool",Workflow Error
+"Queue overflow detected in email notification pipeline",Workflow Error
+"NullPointerException at line 204 in UserService.java",Bug/Exception
+"IndexOutOfBoundsException thrown in DataProcessor.process()",Bug/Exception
+"Unhandled runtime error in payment module: divide by zero",Bug/Exception
+"Stack overflow detected in recursive function call",Bug/Exception
+"SyntaxError: unexpected token at line 87",Bug/Exception
+"Server started successfully on port 8080",General Info
+"Database connection established to postgres://localhost:5432",General Info
+"User john_doe logged in from 10.0.0.1",General Info
+"Backup completed successfully: 3.2 GB archived",General Info
+"Config file reloaded after update to app.yaml",General Info
+"Request received: POST /api/v1/orders from client 192.168.0.10",General Info
